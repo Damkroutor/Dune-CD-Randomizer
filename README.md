@@ -1,6 +1,7 @@
 # DuneCD1993 Randomizer
 
-Randomizer pour **Dune CD** (Cryo, 1993), joué dans l'émulateur Spice86 : carte refaite, troupes mélangées, nouvelles règles pour les Harkonnens, les combats et les déplacements, le tout réglable depuis une fenêtre de paramètres.
+Randomizer pour **Dune CD** (Cryo, 1993), joué dans l'émulateur Spice86 : carte refaite & troupes mélangées. Certaines règles du jeu d'origine sont modifiées par défaut (combats, déplacements, renforts, quelques évenements ajoutés pour éviter des situations de softclock...) pour rendre le randomizer intéressant et plus agréable à jouer. Mais tout est réglable depuis une fenêtre de paramètres.
+Nota : Fait avec IA (j'ai attendu 30 ans pour ce mod, du coup j'ai fait tout seul :p )
 
 ## Téléchargement
 
